@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML - ePortfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1 aria-label="HTML Icon">🛠️ HTML (HyperText Markup Language)</h1>
+    <nav aria-label="Main navigation">
+        <a href="index.html">🏠 Home</a>
+        <a href="fullstack.html">🌐 Full Stack</a>
+        <a href="css.html">🎨 CSS</a>
+        <a href="bootstrap.html">⚡ Bootstrap</a>
+        <a href="javascript.html">📜 JavaScript</a>
+    </nav>
+</header>
+
+<main class="container mt-4">
+
+    <section id="introduction" class="mb-5">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h2>Introduction to HTML</h2>
+                <p>
+                    <strong>HTML</strong> (HyperText Markup Language) is the standard language for creating and structuring web pages. It provides the basic framework for how content is displayed on the internet. HTML is a markup language that uses tags to organize and format text, images, links, and other media on a webpage.
+                </p>
+                <p>
+                    Every website is built upon HTML as the foundation. Modern HTML5 allows for videos, audio, and interactive elements. HTML works together with CSS (for design) and JavaScript (for interactivity). Without HTML, there would be no structure for those technologies to build on.
+                </p>
+                <p>
+                    For beginners, learning HTML is the first step into web development. Even a few lines of code can create a complete web page. Below are 15 common HTML tags and their uses.
+                </p>
+            </div>
+            <div class="col-lg-4 text-center">
+                <img src="public\HTML5_logo_and_wordmark.svg" alt="HTML Illustration" class="img-fluid rounded shadow-sm" style="max-height:160px;">
+            </div>
+        </div> <br>
+    <!-- </section>
+
+    <section id="tags" class="mb-5"> -->
+        <h2>Some Common HTML Tags and Their Uses</h2>
+        <div class="row">
+            <div class="col-md-8">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><b>&lt;html&gt;</b> – Root of an HTML document.</li>
+                    <li class="list-group-item"><b>&lt;head&gt;</b> – Meta-information (title, charset, links).</li>
+                    <li class="list-group-item"><b>&lt;title&gt;</b> – Webpage title in browser tab.</li>
+                    <li class="list-group-item"><b>&lt;body&gt;</b> – All visible content.</li>
+                    <li class="list-group-item"><b>&lt;h1&gt; to &lt;h6&gt;</b> – Heading tags.</li>
+                    <li class="list-group-item"><b>&lt;p&gt;</b> – Paragraphs.</li>
+                    <li class="list-group-item"><b>&lt;a&gt;</b> – Hyperlinks.</li>
+                    <li class="list-group-item"><b>&lt;img&gt;</b> – Images (<i>src</i> and <i>alt</i>).</li>
+                    <li class="list-group-item"><b>&lt;ul&gt;</b> – Unordered list.</li>
+                    <li class="list-group-item"><b>&lt;ol&gt;</b> – Ordered list.</li>
+                    <li class="list-group-item"><b>&lt;li&gt;</b> – List item.</li>
+                    <li class="list-group-item"><b>&lt;br&gt;</b> – Line break.</li>
+                    <li class="list-group-item"><b>&lt;hr&gt;</b> – Horizontal line.</li>
+                    <li class="list-group-item"><b>&lt;div&gt;</b> – Block-level container.</li>
+                    <li class="list-group-item"><b>&lt;span&gt;</b> – Inline container.</li>
+                </ul>
+            </div>
+            <div class="col-md-4 d-flex align-items-center">
+                <div class="alert alert-info w-100">
+                    <span aria-label="Info" role="img">💡</span>
+                    <strong>Tip:</strong> Use semantic tags like <b>&lt;header&gt;</b>, <b>&lt;main&gt;</b>, <b>&lt;footer&gt;</b> for better accessibility and SEO!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="example-html" class="mb-5">
+        <h3>Example: Basic HTML Structure</h3>
+        <div class="code-example-container">
+            <div class="code-column">
+               <pre><code>&lt;header&gt;
+&nbsp; &lt;h1&gt;Welcome to My Portfolio&lt;/h1&gt;
+&nbsp; &lt;nav&gt;
+&nbsp; &nbsp; &lt;a href="#about"&gt;About&lt;/a&gt; |
+&nbsp; &nbsp; &lt;a href="#contact"&gt;Contact&lt;/a&gt;
+&nbsp; &lt;/nav&gt;
+&lt;/header&gt;
+                </code></pre>
+            </div>
+            <div class="output-column">
+                <header class="example-header p-3 rounded bg-light shadow-sm">
+                    <h1 class="mb-2" style="color: blue;">Welcome to My Portfolio</h1>
+                    <nav>
+                        <a href="#about" class="me-2">About</a> |
+                        <a href="#contact" class="ms-2">Contact</a>
+                    </nav>
+                </header>
+            </div>
+        </div> <br>
+    <!-- </section>
+
+    <section id="conclusion" class="mb-5"> -->
+        <h2>Conclusion</h2>
+        <p>
+            HTML is the backbone of web development. By using different tags, developers can structure text, add media, and connect pages together. The 15 tags discussed above form the basic toolkit for any beginner to start creating simple yet functional websites. Once these tags are understood, it becomes easier to move on to advanced concepts and combine HTML with CSS and JavaScript for more professional web development.
+        </p>
+    </section>
+
+</main>
+
+<footer class="text-center mt-4">
+    <p>&copy; 2025 Anil Aryal | CET138 ePortfolio</p>
+    
+    <div class="social-links">
+        <a href="https://github.com/thearyal" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i> GitHub
+        </a> | 
+        
+        <a href="https://linkedin.com/in/anil-aryal-2005s05" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a> | 
+        
+        <a href="mailto:aryalanil@gmail.com">
+            <i class="fas fa-envelope"></i> Email
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>

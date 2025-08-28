@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - ePortfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>/* Style all code blocks */
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1 aria-label="CSS Icon">🎨 CSS (Cascading Style Sheets)</h1>
+    <nav aria-label="Main navigation">
+        <a href="index.html">🏠 Home</a>
+        <a href="fullstack.html">🌐 Full Stack</a>
+        <a href="html.html">🛠️ HTML</a>
+        <a href="bootstrap.html">⚡ Bootstrap</a>
+        <a href="javascript.html">📜 JavaScript</a>
+    </nav>
+</header>
+
+<main class="container mt-4">
+
+    <section id="introduction" class="mb-5">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h2>Introduction to CSS</h2>
+                <p>
+                    <strong>CSS</strong> (Cascading Style Sheets) is the language that brings design and creativity to web pages. While HTML provides the structure, CSS controls colors, fonts, layouts, spacing, and even animations. Without CSS, web pages would be plain and unstyled.
+                </p>
+                <p>
+                    The 'cascading' aspect refers to how styles are prioritized and applied. CSS3 introduced transitions, flexbox, grid layouts, and animations, enabling responsive and modern web designs.
+                </p>
+            </div>
+            <div class="col-lg-4 text-center">
+                <img src="public\CSS-Logo-2011.png" alt="CSS Illustration" class="img-fluid rounded shadow-sm" style="max-height:140px;">
+            </div>
+        </div>
+    </section>
+
+    <section id="types" class="mb-5">
+        <h2>Types of CSS</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <h3>1. Inline CSS</h3>
+                <p>Applied directly to an element using the <code>style</code> attribute.</p>
+                <pre><code>&lt;p style="color: red; font-size: 18px;"&gt;This is a red paragraph.&lt;/p&gt;</code></pre>
+            </div>
+            <div class="col-md-4">
+                <h3>2. Internal CSS</h3>
+                <p>Written inside a <code>&lt;style&gt;</code> tag in the <code>&lt;head&gt;</code> section.</p>
+                <pre><code>&lt;head&gt;
+  &lt;style&gt;
+    h1 { color: blue; text-align: center; }
+    p { font-size: 16px; color: green; }
+  &lt;/style&gt;
+&lt;/head&gt;</code></pre>
+            </div>
+            <div class="col-md-4">
+                <h3>3. External CSS</h3>
+                <p>Written in separate file and linked using the <code>&lt;link&gt;</code> tag.</p>
+                <pre><code>&lt;head&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;</code></pre>
+                
+            </div>
+        </div> <br>
+    <!-- </section>
+
+    <section id="properties" class="mb-5"> -->
+        <h2>Some Common CSS Properties and Their Uses</h2>
+        <div class="row">
+            <div class="col-md-8">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><b>color</b> – Defines the text color. (Example: color: blue;) change text color to blue.</li>
+                    <li class="list-group-item"><b>background-color</b> – Sets the background color of an element. (Example: background-color: green;)</li>
+                    <li class="list-group-item"><b>font-size</b> – Specifies the font size of the text. (Example: font-size: 20px;)</li>
+                    <li class="list-group-item"><b>font-family</b> – Defines which font is used. (Example: font-family: Arial, sans-serif;)</li>
+                    <li class="list-group-item"><b>font-weight</b> – Controls text thickness ( bold, 600).</li>
+                    <li class="list-group-item"><b>text-align</b> – Aligns text horizontally (left, right, center, justify).</li>
+                    <li class="list-group-item"><b>margin</b> – Space outside element (Example: margin: 10px;)</li>
+                    <li class="list-group-item"><b>padding</b> – Space inside element (Example: padding: 15px;)</li>
+                    <li class="list-group-item"><b>border</b> – Sets borders (Example: border: 2px solid black;).</li>
+                    <li class="list-group-item"><b>width</b> – Element width (Example: width: 300px;).</li>
+                    <li class="list-group-item"><b>height</b> – Element height (Example: height: 200px;).</li>
+                    <li class="list-group-item"><b>display</b> – How element is displayed (block, inline, flex, grid).</li>
+                    <li class="list-group-item"><b>position</b> – Positioning method (static, relative, absolute, fixed).</li>
+                    <li class="list-group-item"><b>flex</b> – Flexbox grow/shrink behavior (Example: flex: 1;).</li>
+                    <li class="list-group-item"><b>animation</b> – Animates elements using keyframes (Example: animation: bounce 2s infinite;).</li>
+                </ul>
+            </div>
+            <div class="col-md-4 d-flex align-items-center">
+                <div class="alert alert-info w-100">
+                    <span aria-label="Info" role="img">💡</span>
+                    <strong>Tip:</strong> Use Flexbox and Grid for responsive layouts!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="example-css" class="mb-2">
+        <h3>Example: External CSS Styling</h3>
+        <div class="code-example-container">
+            <div class="code-column">
+                <pre><code>body {
+&nbsp; &nbsp; font-family: Arial, sans-serif;
+&nbsp; &nbsp; background-color: #f9f9f9;
+}
+.styled-div {
+    background-color: #e0f2fe;
+    color: #1a237e;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+                </code></pre>
+            </div>
+            <div class="output-column">
+                <div class="styled-div">
+                    <p>This text is styled with the example CSS.</p>
+                </div>
+            </div>
+        </div> <br>
+    <!-- </section>
+
+    <section id="conclusion" class="mb-5"> -->
+        <h2>Conclusion</h2>
+        <p>
+            CSS is the source of creativity in web design and development. It allows structuring HTML content to look visually appealing and function well across devices. Mastering these properties enables responsive and professional web design.
+        </p>
+    </section>
+
+</main>
+
+<footer class="text-center mt-4">
+    <p>&copy; 2025 Anil Aryal | CET138 ePortfolio</p>
+    
+    <div class="social-links">
+        <a href="https://github.com/thearyal" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i> GitHub
+        </a> | 
+        
+        <a href="https://linkedin.com/in/anil-aryal-2005s05" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i> LinkedIn
+        </a> | 
+        
+        <a href="mailto:aryalanil@gmail.com">
+            <i class="fas fa-envelope"></i> Email
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>
